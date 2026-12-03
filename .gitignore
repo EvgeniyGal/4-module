@@ -1,0 +1,10 @@
+# Build outputs
+build/
+**/build/
+*.user
+*.autosave
+CMakeLists.txt.user
+.qt/
+.qmlcache/
+*.qmlc
+*.jsc
